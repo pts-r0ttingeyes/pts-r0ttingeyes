@@ -311,11 +311,11 @@ $\color{#ac1818}\text{ l0veis4ika as maria uroshiromya ( 07th expansion ). }$
 
 <p align="center"
 
-$\color{#ac1818}\text{ Heart0fGold as karl ( guts & blackpowder ). }$
+$\color{#ac1818}\text{ Heart0fGold as karl ( guts and blackpowder ). }$
 
 <p align="center"
 
-$\color{#ac1818}\text{ Ham-milton as scared french soldier ( guts & blackpowder ). }$
+$\color{#ac1818}\text{ Ham-milton as scared french soldier ( guts and blackpowder ). }$
 
 <p align="center"
 
@@ -347,7 +347,7 @@ $\color{#ac1818}\text{ twottimey as two time  ( forsaken ). }$
 
 <p align="center"
 
-$\color{#ac1818}\text{ 2099s as miguel o'hara  ( atsv/marvel ). }$
+$\color{#ac1818}\text{ 2099s as miguel o'hara  ( atsv / marvel ). }$
 
 <p align="center"
 
