@@ -9,7 +9,7 @@ $$\color{#7b1919}\text{  SO YOU CAN BE MY TRUE LOVE TONIGHT !  }$$
 
 <p align="center"
 
-$$\color{#7b1919}\text{  LAST UPDATED : 11/11/2O26  }$$
+$$\color{#7b1919}\text{  LAST UPDATED : 12/O8/2O26  }$$
 
 <p align="center"
 
@@ -255,6 +255,102 @@ $\color{#ac1818}\text{ itrap-2245 as itrapped ( forsaken ). }$
 
 <p align="center"
 
+$\color{#ac1818}\text{ yunilaili as xeladrag ( the void cult , roblox ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ Iiquidsmooth as eggchan ( unstable universe ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ Chemicalshot as wemmbu ( unstable universe ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ DucksEatBreads as john constantine ( dc ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ cashreggister as goomy ( pokémon ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ blindidolworship as wallter brickstone ( regretevator ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ TheSpoiledRiches as adam murray ( tmc ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ MissingTextuer as mr. puzzles ( calling all villains / smg4 ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ SONNELLINOENTHUSIAST as mafioso ( forsaken ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ 0SEVN7 as 007n7 ( forsaken ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ suguruberry as flash ( dc ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ crazybloxer as scarlet / mk1 ( fe2 ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ NariTheMakoSh4rk as contractee ( forsaken ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ l0veis4ika as maria uroshiromya ( 07th expansion ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ Heart0fGold as karl ( guts & blackpowder ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ Ham-milton as scared french soldier ( guts & blackpowder ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ TOTAL-EXTERMINATION as matthias ( limbus company ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ coinsflips as chance ( forsaken ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ theleaderofnull as therealsquiddo ( myct ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ s6toru as satoru gojo ( jjk ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ CraigTvcker as craig tucker ( south park ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ moe-est as gourdy holloway ( dandy ' s world ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ twottimey as two time  ( forsaken ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ 2099s as miguel o'hara  ( atsv/marvel ). }$
+
+<p align="center"
+
 ![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)
 
 <p align="center"
@@ -283,6 +379,10 @@ $$\color{#9a1818}\text{ anthonytenna / garbagenoise as spamtenna ( deltarune ) .
 
 <p align="center"
 
+$$\color{#9a1818}\text{ Heart0fGold / Ham-milton as michel ney and jean lannes duo ( napoleonic wars ) . }$$ 
+
+<p align="center"
+
 ![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)
 
 <p align="center"
@@ -292,3 +392,15 @@ $$\color{#9a1818}\text{ OTHERS ( PRETTIEST PONIES , ONLINE 24/7 , ECT. ) }$$
 <p align="center"
 
 ![image](https://64.media.tumblr.com/0a7289dbb97ebfe2095a012de32a9f22/1bf8221d27fdef63-b1/s75x75_c1/205d575912c44a1bd51d769d407532dcdf2afb81.gifv) 
+
+<p align="center"
+
+$$\color{#9a1818}\text{ l0veis4ika as prettiest ponies . }$
+
+<p align="center"
+
+$$\color{#9a1818}\text{ Ham-milton as prettiest ponies . }$
+
+<p align="center"
+
+$$\color{#9a1818}\text{ coinsflips as prettiest ponies . }$
