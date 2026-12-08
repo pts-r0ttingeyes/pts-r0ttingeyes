@@ -395,12 +395,12 @@ $$\color{#9a1818}\text{ OTHERS ( PRETTIEST PONIES , ONLINE 24/7 , ECT. ) }$$
 
 <p align="center"
 
-$$\color{#9a1818}\text{ l0veis4ika as prettiest ponies . }$
+$$\color{#9a1818}\text{ l0veis4ika as prettiest ponies . }$$
 
 <p align="center"
 
-$$\color{#9a1818}\text{ Ham-milton as prettiest ponies . }$
+$$\color{#9a1818}\text{ Ham-milton as prettiest ponies . }$$
 
 <p align="center"
 
-$$\color{#9a1818}\text{ coinsflips as prettiest ponies . }$
+$$\color{#9a1818}\text{ coinsflips as prettiest ponies . }$$
