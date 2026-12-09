@@ -9,7 +9,7 @@ $$\color{#7b1919}\text{  SO YOU CAN BE MY TRUE LOVE TONIGHT !  }$$
 
 <p align="center"
 
-$$\color{#7b1919}\text{  LAST UPDATED : 12/O8/2O26  }$$
+$$\color{#7b1919}\text{  LAST UPDATED : 12/O9/2O26  }$$
 
 <p align="center"
 
@@ -351,6 +351,18 @@ $\color{#ac1818}\text{ 2099s as miguel o'hara  ( atsv / marvel ). }$
 
 <p align="center"
 
+$\color{#ac1818}\text{ TheLongLongHoliday as  lt. commander data  ( star trek ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ soukeyeeee as  rui kamishiro  ( pjsk ). }$
+
+<p align="center"
+
+$\color{#ac1818}\text{ Aspenolia as  azurewrath / aspen   ( forsaken ). }$
+
+<p align="center"
+
 ![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)![image](https://64.media.tumblr.com/f43aeefac52dd129bead9ccee0197d7a/1bf8221d27fdef63-5f/s250x400/a62c990bcff386531bdcc4864e87d1d951ec0c6a.gifv)
 
 <p align="center"
@@ -380,6 +392,10 @@ $$\color{#9a1818}\text{ anthonytenna / garbagenoise as spamtenna ( deltarune ) .
 <p align="center"
 
 $$\color{#9a1818}\text{ Heart0fGold / Ham-milton as michel ney and jean lannes duo ( napoleonic wars ) . }$$ 
+
+<p align="center"
+
+$$\color{#9a1818}\text{ TheLongLongHoliday / soukeyeeee as ruikasa duo ( pjsk ) . }$$ 
 
 <p align="center"
 
